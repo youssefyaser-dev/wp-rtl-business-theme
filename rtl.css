@@ -1,0 +1,11 @@
+/* WordPress loads this file automatically on RTL sites, after style.css.
+   Only direction-sensitive rules go here. Layout that uses flex and grid flips by itself. */
+body { direction: rtl; text-align: right; font-family: "Segoe UI", Tahoma, "Noto Naskh Arabic", Arial, sans-serif; line-height: 1.9; }
+.main-nav ul { padding-right: 0; }
+.service, .hero p, .entry-content { text-align: right; }
+ul, ol { padding-right: 1.4em; padding-left: 0; }
+blockquote { border-right: 4px solid var(--brand); border-left: 0; padding: 0 16px 0 0; margin-right: 0; }
+.entry-content img.alignleft { float: right; margin: 0 0 12px 16px; }
+.entry-content img.alignright { float: left; margin: 0 16px 12px 0; }
+/* Keep numbers, code and Latin snippets readable inside Arabic text */
+code, pre, .ltr { direction: ltr; unicode-bidi: embed; text-align: left; }
